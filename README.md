@@ -2,9 +2,10 @@
 
 ### GEMINUS: Dual-aware Global and Scene-Adaptive Mixture-of-Experts for End-to-End Autonomous Driving
 
-Chi Wan<sup>1</sup>, Yixin Cui<sup>1</sup>, Jiatong Du<sup>1</sup>, Shuo Yang<sup>1</sup>, Yulong Bai<sup>1</sup>, Yanjun Huang<sup>1†</sup>
+Chi Wan<sup>1</sup>, Yixin Cui<sup>1</sup>, Jiatong Du<sup>1</sup>, Shuo Yang<sup>1</sup>, Yulong Bai<sup>1</sup>, Nan Li<sup>1</sup>, Peng Yi<sup>2</sup>, Yanjun Huang<sup>1†</sup>
 <br>
-<sup>1</sup> Institute of Intelligent Vehicles, Tongji University (TJU-IIV)
+<sup>1</sup> School of Automotive Studies, Tongji University, Shanghai, China.
+<sup>2</sup> School of Electronics and Information Engineering, Control Science and Engineering Department, Tongji University, Shanghai 200070, China.
 <br>
 (†) Corresponding author.
 <br><br>
